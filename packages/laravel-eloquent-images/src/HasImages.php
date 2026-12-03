@@ -150,6 +150,7 @@ trait HasImages
         if ($values instanceof Image) {
             return Collection::make([$values]);
         }
+
         return Collection::make($values)->map(
             static fn (\Illuminate\Database\Eloquent\Model|string $value): Model => self::parseImage($value)
         );
