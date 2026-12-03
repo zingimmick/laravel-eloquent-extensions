@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        php: [8.2, 8.3, 8.4, 8.5]
+        php: [8.2, 8.3, 8.4, 8.5, 8.6]
         stability: [lowest, highest]
 
     name: PHP ${{ matrix.php }} - ${{ matrix.stability }}
@@ -41,6 +41,10 @@ jobs:
       - if: matrix.php >= '8.2'
         name: Require packages for PHP greater than 8.2
         run: composer require nesbot/carbon:'^2.62.1 || ^3.4' --no-update --dev
+
+      - if: matrix.php >= '8.6'
+        name: Require packages for PHP greater than 8.6
+        run: composer require laravel/framework:'^13.32' --no-update --dev
 
       - name: Install dependencies
         uses: ramsey/composer-install@v4
