@@ -12,7 +12,7 @@ use Rector\Config\RectorConfig;
 return RectorConfig::configure()
     ->withPhpSets()
     ->withSets([PHPUnitSetList::PHPUNIT_CODE_QUALITY, RectorSetList::CUSTOM])
-    ->withPhpstanConfig(__DIR__ . '/phpstan.neon')
+    ->withPHPStanConfigs([__DIR__ . '/phpstan.neon'])
     ->withBootstrapFiles([__DIR__ . '/vendor/larastan/larastan/bootstrap.php'])
     ->withSkip([
         PrivatizeLocalGetterToPropertyRector::class,
