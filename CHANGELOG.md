@@ -8,6 +8,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 PRs and issues are linked, so you can find more about it. Thanks to [ChangelogLinker](https://github.com/Symplify/ChangelogLinker).
 
 <!-- changelog-linker -->
+## 4.0.0 - 2026-12-03
+
+<!-- Release notes generated using configuration in .github/release.yml at 4.x -->
+### What's Changed
+
+#### Other Changes
+
+* Bump minimum version of PHP to 8.2 by @zingimmick in https://github.com/zingimmick/laravel-eloquent-extensions/pull/181
+* Support for PHP 8.6 by @zingimmick in https://github.com/zingimmick/laravel-eloquent-extensions/pull/182
+
+**Full Changelog**: https://github.com/zingimmick/laravel-eloquent-extensions/compare/3.5.0...4.0.0
+
 ## 3.5.0 - 2026-03-18
 
 <!-- Release notes generated using configuration in .github/release.yml at 3.x -->
